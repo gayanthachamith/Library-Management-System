@@ -12,6 +12,14 @@ public class Main {
 
         System.out.println("=== Library Management System ===");
         System.out.println("Commands: add, remove, update, find, list, list-shelf, list-section, exit");
+        System.out.println("1: add");
+        System.out.println("2: remove");
+        System.out.println("3: update");
+        System.out.println("4: find");
+        System.out.println("5: list");
+        System.out.println("6: list-shelf");
+        System.out.println("7: list-section");
+        System.out.println("0: Exit");
 
         while (true) {
             System.out.print("\n> ");
